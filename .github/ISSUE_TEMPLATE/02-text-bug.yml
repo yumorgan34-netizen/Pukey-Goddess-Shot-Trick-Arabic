@@ -1,0 +1,55 @@
+name: خطأ في نص أو ترجمة
+description: نص بقي بالإنجليزية، ترجمة غير دقيقة، نص مقطوع، أو حروف غير متصلة.
+title: "[نص] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        صورة واحدة تساوي عشر رسائل: أرفق لقطة للشاشة إن أمكن (اسحبها إلى مربع الوصف).
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: أين ظهر النص؟
+      options:
+        - القائمة الرئيسية أو الإعدادات
+        - الحوارات وشاشات القصة
+        - المشروبات والسمات والأدوات
+        - الحيل والجوائز
+        - البار وأحداث الليلة
+        - مكان آخر
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: النص الظاهر حاليًا
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: النص المقترح
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: كيف أصل إلى هذه الشاشة؟
+      placeholder: "مثال: لعبة جديدة ← الصعوبة بسيط، ثم أول جولة في البار."
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: إصدار التعريب
+      placeholder: "v1.0"
+    validations:
+      required: true
