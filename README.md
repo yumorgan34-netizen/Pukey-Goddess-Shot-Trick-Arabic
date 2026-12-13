@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -39,8 +39,8 @@
 | **اللعبة** | PUKEY GODDESS SHOT TRICK — Drunken Goddess Reflux |
 | **المعرّف على Steam** | [4150720](https://store.steampowered.com/app/4150720) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0 — 2026-12-08 |
-| **حجم التعريب** | 2,152,728 بايت داخل اللعبة — وحزمة التحميل 877,772 بايت |
+| **الإصدار** | v1.1 — 2026-12-13 |
+| **حجم التعريب** | 38.2 م.ب — حزمة التحميل |
 | **صيغة التوزيع** | حزمة ZIP — مثبّت + ثلاثة ملفات حزمة |
 
 ## ما الذي يشمله
@@ -85,13 +85,13 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile PukeyGoddess_Arabic_v1.0.zip SHA256
+certutil -hashfile PukeyGoddess_Arabic_v1.1.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-ed093c2b7265ae862e76b82b7af9490ba5b4e3a7d35a343622eaef28b258e052
+7e16debfae172b68bfb7a389f9d148786a2ad27e3f91d7de8b7ab2230c6fb999
 ```
 
 وللتحقق من الملفات بعد فك الضغط:
@@ -167,6 +167,10 @@ PukeyGoddessShotTrickArabicPatch.exe --uninstall --dir "...\PUKEY_GODDESS_SHOT_T
 
 ## سجل التغييرات
 
+### v1.1 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
+
 ### v1.0 — 2026-12-08
 
 - أول إصدار: 1,422 نصًا في حزمة من ثلاثة ملفات داخل `Content\Paks`.
@@ -197,7 +201,7 @@ An Arabic localization for PUKEY GODDESS SHOT TRICK (Drunken Goddess Reflux): 1,
 - **Install:** close the game, run `PukeyGoddessShotTrickArabicPatch.exe`, confirm the game folder (auto-detected from Steam, or browse to `...\PUKEY_GODDESS_SHOT_TRICK\Content\Paks`), press install, then pick **العربية** under Settings → Language.
 - **Language slot:** the game's language list is hard-coded, and the Turkish slot is the one that renders connected right-to-left Arabic, so the pack lives in the Turkish files and the entry is relabelled «العربية».
 - **Uninstall:** press uninstall in the tool, run `إزالة_التعريب.cmd`, or delete the three `PUKEY_GODDESS_SHOT_TRICK-Windows_P.{utoc,ucas,pak}` files.
-- **Integrity:** `certutil -hashfile PukeyGoddess_Arabic_v1.0.zip SHA256` should give `ed093c2b7265ae862e76b82b7af9490ba5b4e3a7d35a343622eaef28b258e052`.
+- **Integrity:** `certutil -hashfile PukeyGoddess_Arabic_v1.1.zip SHA256` should give `7e16debfae172b68bfb7a389f9d148786a2ad27e3f91d7de8b7ab2230c6fb999`.
 - **Font:** the pack carries Noto Naskh, because the game's own fonts have no Arabic glyphs.
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic/releases).
